@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm TealBeagle79
 
-<!--
-**TealBeagle79/TealBeagle79** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · Collecting side projects
 
-Here are some ideas to get you started:
+> Good morning, I'm a machine learning engineer. Contributing to open source. Learning Croatian. 🔐 🔧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Into camping and origami. A firm believer in good documentation.
+
+**What are you working on right now?**
+Building a Rust rewrite of something; Learning R and SQL; Exploring Python.
+
+**What do you work with?**
+`R` · `JavaScript & Node.js` · `JavaScript` · `TypeScript` · `Go & PostgreSQL`.
+
+**What do you do?**
+I'm a backend developer. Small tools, big plans. Based in Delft, Netherlands.
+
+**Which languages do you speak?**
+Learning Hindi & Ukrainian.
